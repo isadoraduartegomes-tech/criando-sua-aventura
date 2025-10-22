@@ -1,0 +1,63 @@
+
+body {
+  background-color: rgb(8, 145, 145);
+  color: aliceblue;
+  font-family: "Chakra Petch", sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 700px;
+  margin: 0;
+}
+
+button {
+  background-color: rgb(134, 224, 194);
+  color: rgb(38, 107, 84);
+  font-family: "Chakra Petch", sans-serif;
+  border: none;
+  padding: 10px 20px;
+  margin: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: rgb(113, 207, 180);
+}
+
+main {
+  text-align: center;
+  max-width: 90%;
+}
+
+img {
+  max-width: 50%;
+  border-radius: 10px;
+}
+
+.passo {
+  display: none;
+}
+
+.passo.ativo {
+  display: block;
+}
+
+/* Animação opcional para passos finais */
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mensagem-final {
+  font-weight: bold;
+  font-size: 1.3em;
+  margin-top: 20px;
+}
